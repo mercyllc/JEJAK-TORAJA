@@ -1,0 +1,6 @@
+{
+  "name": "Jejak Toraja",
+  "description": "Kisah interaktif dan pengalaman visual 3D bertema warisan budaya Tana Toraja serta rumah adat Tongkonan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
