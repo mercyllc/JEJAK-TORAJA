@@ -1,0 +1,10 @@
+{
+  "file": "hutan-toraja-500m.glb",
+  "permanent": true,
+  "mapSizeMeters": 500,
+  "northAxis": "-X",
+  "spawn": {
+    "x": -115,
+    "z": 0
+  }
+}
