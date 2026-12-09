@@ -1,0 +1,207 @@
+:root {
+  color-scheme: dark;
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --surface-obsidian: #0b0e12;
+  --surface-glass: rgba(13, 17, 23, 0.64);
+  --surface-glass-strong: rgba(11, 15, 20, 0.84);
+  --border-glass: rgba(244, 234, 214, 0.16);
+  --border-gold: rgba(219, 175, 108, 0.42);
+  --ink-ivory: #f6f0e4;
+  --ink-muted: #c6bcaa;
+  --accent-gold: #dfaf63;
+  --accent-terracotta: #b8563c;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-body);
+  background-color: var(--surface-obsidian);
+  color: var(--ink-ivory);
+}
+
+/* Sleek dark scrollbar matching the in-game smartphone surface (no white track) */
+.phone-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(143, 173, 187, 0.3) transparent;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.phone-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.phone-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(143, 173, 187, 0.28);
+  border-radius: 999px;
+}
+
+.phone-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(143, 173, 187, 0.48);
+}
+
+.phone-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Kena-inspired luminous organic title & menu text */
+.title-glow {
+  text-shadow:
+    0 2px 18px rgba(0, 0, 0, 0.72),
+    0 0 36px rgba(246, 235, 214, 0.22);
+}
+
+.menu-link-shadow {
+  text-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.85),
+    0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.menu-link-active {
+  text-shadow:
+    0 0 22px rgba(246, 220, 172, 0.55),
+    0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+/* Atmospheric scrims for high-contrast typography over sunlit photography */
+.menu-scrim {
+  background: linear-gradient(
+    95deg,
+    rgba(9, 12, 16, 0.82) 0%,
+    rgba(10, 14, 19, 0.56) 30%,
+    rgba(10, 14, 19, 0.18) 58%,
+    rgba(9, 12, 16, 0.34) 100%
+  );
+}
+
+.menu-vignette {
+  background: radial-gradient(
+    ellipse at 65% 48%,
+    transparent 35%,
+    rgba(6, 9, 13, 0.52) 100%
+  );
+}
+
+/* Frosted glass overlay explicitly requested for Settings & Modals */
+.toraja-glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 22, 28, 0.72) 0%,
+    rgba(11, 14, 19, 0.78) 100%
+  );
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid var(--border-glass);
+  box-shadow:
+    0 28px 90px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 248, 234, 0.12);
+}
+
+/* Visual Novel Dialogue Box — deep dark backing for crisp white speaker & dialogue contrast */
+.vn-dialogue-box {
+  background-color: rgba(8, 10, 15, 0.92);
+  background-image:
+    radial-gradient(
+      circle at 12px 12px,
+      rgba(223, 175, 99, 0.05) 1.1px,
+      transparent 1.3px
+    ),
+    linear-gradient(
+      180deg,
+      rgba(12, 14, 21, 0.92) 0%,
+      rgba(7, 9, 14, 0.96) 100%
+    );
+  background-size: 24px 24px, 100% 100%;
+  border: 1px solid rgba(236, 214, 177, 0.24);
+  box-shadow:
+    0 20px 54px rgba(0, 0, 0, 0.68),
+    inset 0 1px 0 rgba(255, 245, 225, 0.1);
+  position: relative;
+}
+
+/* Custom Range Slider for Mouse Sensitivity */
+.toraja-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(246, 240, 228, 0.16);
+  outline: none;
+  cursor: pointer;
+}
+
+.toraja-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f5e6cc;
+  border: 2px solid #c99247;
+  box-shadow: 0 0 14px rgba(223, 175, 99, 0.55);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms ease;
+}
+
+.toraja-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+  background: #ffffff;
+}
+
+.toraja-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f5e6cc;
+  border: 2px solid #c99247;
+  box-shadow: 0 0 14px rgba(223, 175, 99, 0.55);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dialogue continue caret float */
+@keyframes glyphFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.animate-glyph-float {
+  animation: glyphFloat 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glyph-float {
+    animation: none;
+  }
+}
