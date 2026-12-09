@@ -21,6 +21,7 @@ import {
 import { createTorchFlameShaderMaterial } from './three/torchShader.js';
 import { applyWaterRippleShader } from './three/waterRippleShader.js';
 import { createHighlandParticles } from './three/atmosphereParticleShader.js';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import App from './App.tsx';
 import './index.css';
 
@@ -2685,7 +2686,10 @@ if (rootElement) {
     React.createElement(
       React.StrictMode,
       null,
-      React.createElement(App, { mount3DScene: mountTongkonan3DScene })
+      React.createElement(React.Fragment, null,
+        React.createElement(App, { mount3DScene: mountTongkonan3DScene }),
+        React.createElement(SpeedInsights)
+      )
     )
   );
 }
